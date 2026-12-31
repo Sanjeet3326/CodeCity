@@ -1,0 +1,167 @@
+.reviewChanges,
+.campaign button.reviewChanges,
+.runPanel button.reviewChanges {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #a2f7db;
+  color: #0b2734;
+  border-radius: 9px;
+  padding: 11px 14px;
+  font-weight: 700;
+  width: 100%;
+  margin: 12px 0;
+}
+.deliveryDialog {
+  padding: 24px;
+  color: #deebf7;
+  background: #10263a;
+  border: 1px solid #466276;
+  border-radius: 18px;
+  width: min(680px, 96vw);
+  max-height: 92dvh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  visibility: visible;
+  box-shadow: 0 10px 60px #01101e80;
+}
+.deliveryDialog::backdrop {
+  background: #011321bd;
+}
+.deliveryTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 13px var(--mono);
+  color: #89f5ce;
+}
+.deliveryDialog h2 {
+  margin: 8px 0;
+  font-size: 24px;
+  letter-spacing: -0.5px;
+}
+.deliveryDialog .branchInfo,
+.deliveryDialog code {
+  display: block;
+  font: 13px/1.5 var(--mono);
+  color: #a8c8dd;
+}
+.deliveryDialog details,
+.deliveryDialog label {
+  display: block;
+  background: transparent;
+  color: #d3e5f2;
+  border: 0;
+  padding: 0;
+  margin: 10px 0 6px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.deliveryDialog summary {
+  cursor: pointer;
+}
+.deliveryDialog pre {
+  min-height: 0;
+  margin: 8px 0 14px;
+  max-height: 24vh;
+  overflow: auto;
+  background: #071928;
+  padding: 12px;
+  color: #c4d6e8;
+  border-radius: 9px;
+  white-space: pre-wrap;
+  font: 12px/1.65 var(--mono);
+}
+.deliveryDialog .added,
+.runPanel .commitLink {
+  color: #84f8c8;
+}
+.deliveryDialog .removed {
+  color: #ffad99;
+}
+.deliveryDialog h3 {
+  margin: 8px 0;
+  font-size: 16px;
+}
+.deliveryDialog input:focus-visible {
+  outline: 2px solid #84f8c8;
+}
+.deliveryDialog a {
+  color: #84f8c8;
+}
+.deliveryDialog textarea {
+  min-height: 78px;
+  line-height: 1.4;
+  resize: vertical;
+  white-space: pre-wrap;
+}
+.deliveryDialog textarea,
+.deliveryDialog select,
+.deliveryDialog input[type="text"] {
+  display: block;
+  width: 100%;
+  padding: 9px;
+  background: #19364b;
+  color: white;
+  border: 1px solid #527288;
+  margin-top: 4px;
+  border-radius: 8px;
+}
+.deliveryDialog label.checkLine {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.deliveryDialog input[type="checkbox"] {
+  appearance: auto;
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  accent-color: #87efc7;
+  margin: 2px 0;
+}
+.deliveryDialog button,
+.campaign .deliveryDialog button {
+  border-radius: 9px;
+  padding: 8px;
+  width: auto;
+  background: #263e50;
+  color: white;
+}
+.deliveryDialog button.deliverAction,
+.campaign .deliveryDialog button.deliverAction {
+  background: #86f7cc;
+  color: #0b2933;
+  margin: 12px 0;
+  width: 100%;
+  justify-content: center;
+  padding: 12px;
+  font-weight: 700;
+}
+.deliveryDialog button:disabled {
+  opacity: 0.45;
+}
+.deliveryDialog [role="status"] {
+  font: 13px var(--mono);
+  color: #ffd77f;
+}
+@media (min-width: 700px) {
+  .deliveryDialog:has(textarea) {
+    padding: 16px 22px;
+  }
+  .deliveryDialog:has(textarea) label {
+    margin: 6px 0 4px;
+  }
+  .deliveryDialog:has(textarea) button.deliverAction {
+    margin: 6px 0;
+    padding: 10px;
+  }
+  .deliveryDialog:has(textarea) h2 {
+    margin: 2px 0;
+  }
+  .deliveryDialog:has(textarea) pre {
+    padding: 8px;
+    margin: 5px 0;
+  }
+}
