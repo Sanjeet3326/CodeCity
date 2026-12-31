@@ -1,0 +1,31 @@
+.projectTools details,
+.projectTools label {
+  margin: 12px 0;
+}
+.projectTools summary,
+.projectTools button {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.projectTools summary {
+  font-weight: 600;
+  padding: 8px 0;
+}
+.projectTools pre {
+  max-height: 220px;
+  overflow: auto;
+  background: #192835;
+  color: #ecf4fb;
+  padding: 12px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.projectTools [role="alert"] {
+  color: #952812;
+}
+.projectTools details button {
+  display: block;
+  padding: 6px;
+}
