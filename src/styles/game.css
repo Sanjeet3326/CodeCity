@@ -1,0 +1,281 @@
+header .playGame {
+  margin-left: auto;
+  background: #19343c;
+  color: #92fbd4;
+  padding: 10px 16px;
+}
+.playGame + .gpsButton {
+  margin-left: 0;
+}
+.runShade.shade {
+  z-index: 60;
+  background: rgba(7, 22, 38, 0.64);
+  visibility: visible !important;
+}
+.runPanel {
+  background: #122638;
+  color: white;
+  padding: 26px 29px 18px;
+  border: 1px solid #536876;
+  border-radius: 21px;
+  box-shadow: 0 18px 75px #03101d66;
+  width: min(445px, 94vw);
+  max-height: 90dvh;
+  margin: 0;
+  overflow: auto;
+}
+.runPanel header {
+  color: #85f2c6;
+  letter-spacing: 1.3px;
+  font: 12px var(--mono);
+  background: none;
+  padding: 0;
+  height: auto;
+  border: 0;
+  gap: 10px;
+}
+.runPanel header b {
+  margin-left: auto;
+  color: #ffd16e;
+  white-space: nowrap;
+}
+.runPanel h1 {
+  margin: 20px 0 8px;
+  font-size: 42px;
+  line-height: 1;
+  letter-spacing: -2px;
+}
+.runPanel p {
+  color: #d4e0ea;
+  line-height: 1.55;
+  font-size: 14px;
+}
+.runPanel p strong {
+  display: inline;
+  color: #92fbd4;
+  overflow-wrap: anywhere;
+}
+.steps {
+  padding: 14px;
+  background: #1f394b;
+  border-radius: 12px;
+}
+.steps > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.steps > div + div {
+  margin-top: 13px;
+}
+.steps svg {
+  color: #72eac4;
+}
+.runAction,
+.quitRun {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+}
+.runAction {
+  background: #85f2c6;
+  color: #112a37;
+  font-weight: 700;
+}
+.runAction:hover {
+  background: #affadd;
+}
+.quitRun {
+  color: #cedbe7;
+}
+.quitRun:hover,
+.runHud button:hover {
+  background: #294555;
+}
+.nextFile {
+  padding: 12px 0;
+  color: #ffdb92;
+  overflow-wrap: anywhere;
+  font: 12px var(--mono);
+}
+.resultScore {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #ffce73;
+}
+.resultScore small {
+  margin: 0;
+  color: inherit;
+}
+.resultScore em {
+  background: #265450;
+  color: #91ffd9;
+}
+.runHeader {
+  background: #122638;
+  color: white;
+  border: none;
+}
+.runHeader .logo {
+  border: 0;
+}
+.runHud,
+.runHud div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.runHud {
+  flex: 1;
+  gap: 20px;
+  font: 14px var(--mono);
+}
+.runHud b {
+  color: #85f2c6;
+  letter-spacing: 2px;
+}
+.runHud div {
+  margin-left: auto;
+}
+.runHud strong {
+  color: #ffd16e;
+  white-space: nowrap;
+  font-size: 17px;
+}
+.runHud span {
+  white-space: nowrap;
+}
+.missionName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.terminalTask.card {
+  right: 18px;
+  bottom: 98px;
+  width: min(320px, 94vw);
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+  background: #112637;
+  color: white;
+  border-color: #436673;
+  overflow-wrap: anywhere;
+}
+.terminalTask small {
+  margin: 0;
+  color: #92fbd4;
+  letter-spacing: 1px;
+}
+.terminalTask b {
+  font-size: 16px;
+}
+.terminalTask > div {
+  display: grid;
+  gap: 5px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.terminalTask > div button {
+  background: #304d60;
+  padding: 12px 3px;
+  display: block;
+  overflow-wrap: anywhere;
+}
+.terminalTask > div button:hover {
+  background: #507185;
+}
+.terminalTask > div button:disabled {
+  background: #812e32;
+  text-decoration: line-through;
+}
+.terminalTask span {
+  color: #ffe0a9;
+  font-size: 13px;
+}
+.terminalTask > button:not(.runAction):hover {
+  background: #34546a;
+}
+@media (max-width: 950px) {
+  .runHud {
+    gap: 10px;
+  }
+  .runHud b {
+    font-size: 12px;
+  }
+  .terminalTask.card {
+    padding: 11px;
+    right: 3vw;
+    bottom: 85px;
+    max-height: calc(100dvh - 200px);
+    overflow: auto;
+  }
+  header .playGame {
+    padding: 8px;
+  }
+}
+@media (max-width: 560px) {
+  header .playGame {
+    font-size: 12px;
+    gap: 3px;
+  }
+  .runHeader .logo {
+    display: none;
+  }
+  .runHud {
+    font-size: 12px;
+  }
+  .runPanel {
+    padding: 18px;
+  }
+  .runPanel h1 {
+    font-size: 34px;
+  }
+  .runPanel header {
+    font-size: 10px;
+  }
+  .runHud div {
+    gap: 1px;
+  }
+  .runHud strong {
+    font-size: 14px;
+  }
+  .runHud svg {
+    width: 15px;
+  }
+  header .playGame svg {
+    display: none;
+  }
+  .runHeader ~ .guidance {
+    top: 76px;
+  }
+  .runHeader ~ .dashboard {
+    top: 76px;
+  }
+}
+@media (max-width: 400px) {
+  header .help {
+    display: none;
+  }
+  .logo {
+    font-size: 16px;
+  }
+  .logo svg {
+    width: 21px;
+  }
+  header {
+    padding: 0 6px;
+  }
+  .runHud b {
+    letter-spacing: 0;
+  }
+}
+@media (max-height: 500px) {
+  .terminalTask.card {
+    bottom: 68px;
+    max-height: calc(100dvh - 142px);
+  }
+}

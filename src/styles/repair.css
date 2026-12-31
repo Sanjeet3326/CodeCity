@@ -1,0 +1,212 @@
+.campaign {
+  margin-top: 18px;
+  border-bottom: 1px solid #385364;
+  padding-bottom: 14px;
+}
+.campaign strong,
+.campaign button,
+.benchBar,
+.benchActions,
+.benchActions button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.campaign strong {
+  font-size: 19px;
+  color: #86f6ce;
+}
+.campaign span,
+.benchBar button {
+  margin-left: auto;
+  font: 12px var(--mono);
+}
+.campaign button,
+.benchActions button,
+.benchBar button {
+  background: #213e53;
+  color: white;
+  padding: 10px;
+  border-radius: 9px;
+}
+.campaign button {
+  width: 100%;
+  margin: 5px 0;
+}
+.campaign button svg {
+  width: 17px;
+}
+.campaign button:not(:disabled):hover,
+.benchActions button:hover,
+.benchBar button:hover {
+  background: #325c72;
+}
+.campaign button:disabled,
+.benchActions button:disabled {
+  opacity: 0.53;
+  cursor: default;
+}
+.campaign button:not(:disabled) span,
+.workbench .good {
+  color: #82f7c7;
+}
+.interior .workbench {
+  position: absolute;
+  inset: 0;
+  background: #061724ad;
+  display: grid;
+  place-items: center;
+  z-index: 50;
+  pointer-events: auto;
+}
+.workbench section {
+  width: min(930px, 96vw);
+  max-height: 94dvh;
+  overflow: auto;
+  background: #122638;
+  color: white;
+  border-radius: 18px;
+  border: 1px solid #557185;
+  padding: clamp(14px, 3vw, 28px);
+}
+.benchBar {
+  color: #82f7c7;
+  font: 13px var(--mono);
+  min-height: 41px;
+}
+.benchBar button {
+  padding: 7px 10px;
+}
+.workbench h2 {
+  margin: 6px 0;
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+.workbench p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 8px 0 16px;
+  color: #d6e8f1;
+}
+.benchGrid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 20px;
+}
+.benchGrid > div {
+  min-width: 0;
+}
+.workbench textarea {
+  background: #081a2b;
+  color: #d7f9ff;
+  border: 1px solid #365368;
+  border-radius: 9px;
+  resize: vertical;
+  width: 100%;
+  padding: 14px;
+  min-height: 245px;
+  tab-size: 2;
+  font: 14px/1.65 var(--mono);
+  outline-color: #82f7c7;
+}
+.workbench small {
+  color: #adbfce;
+  line-height: 1.5;
+  font-size: 12px;
+}
+.cases table {
+  width: 100%;
+  text-align: left;
+  font: 13px var(--mono);
+  overflow-wrap: anywhere;
+}
+.cases th,
+.cases td {
+  border-bottom: 1px solid #304659;
+  padding: 7px 3px;
+}
+.cases th {
+  color: #b3c7d6;
+}
+.workbench .bad {
+  color: #ff9384;
+}
+.benchActions {
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+.benchActions button:first-child {
+  margin-right: auto;
+}
+.benchActions button:last-child:not(:disabled) {
+  background: #82f7c7;
+  color: #0b2432;
+}
+@media (max-width: 760px) {
+  .benchGrid {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .workbench textarea {
+    min-height: 160px;
+    font-size: 13px;
+  }
+  .benchActions button {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .benchActions {
+    gap: 4px;
+  }
+  .cases td {
+    padding: 4px;
+  }
+  .benchBar {
+    font-size: 11px;
+  }
+}
+.issueScroll {
+  max-height: 30vh;
+  overflow: auto;
+}
+.repoIssues button b,
+.repoIssues small {
+  display: block;
+  overflow-wrap: anywhere;
+  text-align: left;
+  min-width: 0;
+}
+.repoIssues button small {
+  font: 11px var(--mono);
+  color: #bdd3e2;
+  margin-top: 4px;
+}
+.repoIssues button span {
+  flex-shrink: 0;
+}
+.issueCount {
+  background: #96ffd6;
+  color: #173145;
+  padding: 1px 6px;
+  border-radius: 9px;
+  font: 12px var(--mono);
+}
+.workbench .benchBar,
+.runPanel p {
+  overflow-wrap: anywhere;
+}
+.workbench .benchBar button {
+  flex-shrink: 0;
+}
+.workbench textarea {
+  white-space: pre;
+}
+@media (max-width: 450px) {
+  header .playGame:has(.issueCount) {
+    padding: 6px 4px;
+  }
+  .issueCount {
+    padding: 1px 3px;
+    font-size: 10px;
+  }
+}
