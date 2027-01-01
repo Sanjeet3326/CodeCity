@@ -1,0 +1,12 @@
+node_modules/
+.deps/
+dist/
+__pycache__/
+codecity-*.json
+.env
+
+test-results/
+.ruff_cache/
+docs/screenshots/*-failure.png
+docs/screenshots/*-error.png
+docs/screenshots/push-review.png
